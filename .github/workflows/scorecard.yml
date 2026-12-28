@@ -17,6 +17,10 @@ jobs:
   analysis:
     uses: metadatastician/standards/.github/workflows/scorecard-reusable.yml@4c4951a37b35d1b85ef854371c53e33df302bca8
     permissions:
+      actions: read
+      contents: read
+      security-events: write
+      id-token: write
   contents: read
   security-events: write
   id-token: write
